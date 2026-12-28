@@ -2,7 +2,7 @@
 
 **Capa de compatibilidad en Rust que ejecuta software de consola en Windows, con los gráficos en Vulkan.** [English below](#english)
 
-> Este repositorio solo cuenta los avances. El código es privado por ahora y aquí no hay nada que descargar.
+> Este repositorio solo cuenta los avances. **El código será público en cuanto el proyecto esté acabado.** Mientras tanto seguirá siendo privado y aquí solo iré subiendo los avances. Todavía no hay nada que descargar.
 
 ## Cómo va
 
@@ -53,7 +53,7 @@ Si sabes de Vulkan, sombreadores, emulación o Rust, escríbeme a [misterios903@
 
 ## English
 
-**A compatibility layer written in Rust that runs console software on Windows, with graphics on Vulkan.** This repository only tracks progress. The code is private for now and there is nothing to download.
+**A compatibility layer written in Rust that runs console software on Windows, with graphics on Vulkan.** **The code will be made public once the project is finished.** Until then it stays private and I will only post progress here. There is nothing to download yet.
 
 **Status, 28 December 2026:** it reaches an open 3D world with image and sound, but it is not playable yet. It runs at 2 to 3 FPS and the GPU sometimes hangs. Lighting, reflections and text are still incomplete.
 
